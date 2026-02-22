@@ -1,3 +1,14 @@
 <resources>
     <string name="app_name">CampusFit</string>
+    <string name="logo_text">CAMPUSFIT</string>
+    <string name="subtitle_text">Log in to your account</string>
+    <string name="login_tab">Login</string>
+    <string name="register_tab">Register</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="remember_me">Remember Me</string>
+    <string name="login_btn">LOGIN</string>
+    <string name="or_login_using">or login using</string>
+    <string name="google_btn">Google</string>
 </resources>

@@ -2,4 +2,10 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="bg_grey">#EFEFEF</color>
+    <color name="teal_primary">#338473</color>
+    <color name="teal_dark">#1A362F</color>
+    <color name="toggle_bg">#D9D1CE</color>
+    <color name="google_btn_bg">#F2F2F2</color>
+    <color name="grey_text">#757575</color>
 </resources>
